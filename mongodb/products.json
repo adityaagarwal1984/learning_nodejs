@@ -1,0 +1,10 @@
+{ "name": "Laptop", "category": "Electronics", "price": 55000, "brand": "HP", "inStock": true }
+{ "name": "Smartphone", "category": "Electronics", "price": 25000, "brand": "Samsung", "inStock": true }
+{ "name": "Headphones", "category": "Accessories", "price": 1500, "brand": "Boat", "inStock": false }
+{ "name": "Keyboard", "category": "Accessories", "price": 800, "brand": "Logitech", "inStock": true }
+{ "name": "Monitor", "category": "Electronics", "price": 12000, "brand": "Dell", "inStock": true }
+{ "name": "Smartwatch", "category": "Wearables", "price": 4000, "brand": "Noise", "inStock": true }
+{ "name": "Tablet", "category": "Electronics", "price": 30000, "brand": "Apple", "inStock": false }
+{ "name": "Mouse", "category": "Accessories", "price": 600, "brand": "HP", "inStock": true }
+{ "name": "Printer", "category": "Electronics", "price": 8500, "brand": "Canon", "inStock": true }
+{ "name": "Camera", "category": "Electronics", "price": 45000, "brand": "Sony", "inStock": false }
